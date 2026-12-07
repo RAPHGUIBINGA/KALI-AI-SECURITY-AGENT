@@ -1,0 +1,31 @@
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Sauvegardes
+*.backup*
+*.bak
+*.old
+
+# Journaux et traces
+*.log
+logs/*
+!logs/.gitkeep
+
+# Secrets et configurations privées
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ssh/
+claude_desktop_config.json
+
+# Fichiers système
+.DS_Store
+Thumbs.db
